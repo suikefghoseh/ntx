@@ -1,0 +1,31 @@
+{
+ "idle": {
+  "at": "2026-12-06T16:58:18Z",
+  "why": "last attempt 29 minutes ago, next after 50"
+ },
+ "month": "2026-12",
+ "usd": 13.944,
+ "runs": 137,
+ "cap_usd": 150.0,
+ "last_attempt": "2026-12-06T17:28:19Z",
+ "free_fail": false,
+ "last_ok": "2026-12-06T17:28:19Z",
+ "last": {
+  "at": "2026-12-06T17:28:19Z",
+  "outcome": "ok",
+  "detail": "",
+  "model": "claude-sonnet-5-5",
+  "stop": "end_turn",
+  "lines": 8,
+  "tokens": {
+   "input": 4,
+   "cache_write": 18936,
+   "cache_read": 0,
+   "output": 180,
+   "search": 0
+  },
+  "usd": 0.0491,
+  "seconds": 3,
+  "merge": "added 0: none / updated 8; tagged 0; dropped 0: none / total now 79; skipped for low fit 0; Roblox list: 3523 games read / hottest: Spider-Man: Beyond the Spider-Verse (first trailer Dec 7) (47); Drake Fortnite concert (Out of Time live event) (46); Spotify Wrapped 2026 (44)"
+ }
+}
