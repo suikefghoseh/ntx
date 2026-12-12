@@ -1,0 +1,31 @@
+{
+ "idle": {
+  "at": "2026-12-12T14:58:31Z",
+  "why": "last attempt 29 minutes ago, next after 50"
+ },
+ "month": "2026-12",
+ "usd": 27.7073,
+ "runs": 277,
+ "cap_usd": 150.0,
+ "last_attempt": "2026-12-12T14:28:33Z",
+ "free_fail": false,
+ "last_ok": "2026-12-12T14:28:33Z",
+ "last": {
+  "at": "2026-12-12T14:28:33Z",
+  "outcome": "ok",
+  "detail": "",
+  "model": "claude-sonnet-5-5",
+  "stop": "end_turn",
+  "lines": 13,
+  "tokens": {
+   "input": 8,
+   "cache_write": 25346,
+   "cache_read": 44270,
+   "output": 977,
+   "search": 5
+  },
+  "usd": 0.1276,
+  "seconds": 15,
+  "merge": "added 0: none / updated 13; tagged 0; dropped 0: none / total now 80; skipped for low fit 0; Roblox list: 3839 games read / hottest: Sonic the Hedgehog 4 (full trailer Dec 9) (55); How to Train Your Dragon 2 (live-action, first trailer Dec 10) (54); My Only Vice (Justice & The Weeknd, GTA VI song) (54)"
+ }
+}
