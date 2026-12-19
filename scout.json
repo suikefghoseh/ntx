@@ -1,0 +1,31 @@
+{
+ "idle": {
+  "at": "2026-12-19T10:58:57Z",
+  "why": "last attempt 30 minutes ago, next after 50"
+ },
+ "month": "2026-12",
+ "usd": 45.1752,
+ "runs": 440,
+ "cap_usd": 150.0,
+ "last_attempt": "2026-12-19T10:28:50Z",
+ "free_fail": false,
+ "last_ok": "2026-12-19T10:28:50Z",
+ "last": {
+  "at": "2026-12-19T10:28:50Z",
+  "outcome": "ok",
+  "detail": "",
+  "model": "claude-sonnet-5-5",
+  "stop": "end_turn",
+  "lines": 11,
+  "tokens": {
+   "input": 8,
+   "cache_write": 20549,
+   "cache_read": 38921,
+   "output": 969,
+   "search": 2
+  },
+  "usd": 0.085,
+  "seconds": 11,
+  "merge": "added 1: clickeez-fidget-toy / updated 10; tagged 0; dropped 0: none / total now 74; skipped for low fit 0; Roblox list: 4336 games read / hottest: Dunesday (Avengers: Doomsday + Dune: Part Three double feature) (73); Harry Potter HBO series (premieres Dec 25) (48); The Angry Birds Movie 3 (Dec 23) (45)"
+ }
+}
