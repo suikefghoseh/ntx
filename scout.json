@@ -1,0 +1,23 @@
+{
+ "idle": {
+  "at": "2027-01-02T15:58:29Z",
+  "why": "last attempt 4 minutes ago, next after 25"
+ },
+ "month": "2027-01",
+ "usd": 1.0846,
+ "runs": 68,
+ "cap_usd": 150.0,
+ "last_attempt": "2027-01-02T18:58:42Z",
+ "free_fail": true,
+ "last_ok": "2027-01-01T10:28:42Z",
+ "last": {
+  "at": "2027-01-02T18:58:42Z",
+  "outcome": "failed",
+  "detail": "AuthenticationError: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Cie6wgDgXftheffPBRCzi'}",
+  "model": "claude-sonnet-5-5",
+  "tokens": {},
+  "usd": 0.0,
+  "seconds": 0,
+  "merge": ""
+ }
+}
